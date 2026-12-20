@@ -24,3 +24,4 @@ Enter second number: 7
 12
 ```
 ## Result
+Thus the python program is excecuted and verified.
