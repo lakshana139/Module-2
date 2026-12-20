@@ -28,3 +28,4 @@ Enter second number: 3
 1
 ```
 ## Result
+Thus the python program is excecuted and verified.
