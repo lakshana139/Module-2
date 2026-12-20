@@ -20,3 +20,4 @@ print(bin(a))
 ```
 
 ## Result
+Thus the python program is excecuted and verified.
